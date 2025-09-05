@@ -42,7 +42,7 @@ class handler(BaseHTTPRequestHandler):
                     "Content-Type": "application/json",
                 },
                 json={
-                    "model": "mistral-7b-instruct",
+                    "model": "mistralai/mistral-7b-instruct",
                     "messages": full_messages,
                     "temperature": 0.7,
                 },
