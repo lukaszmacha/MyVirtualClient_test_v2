@@ -42,7 +42,7 @@ class handler(BaseHTTPRequestHandler):
                     "Content-Type": "application/json",
                 },
                 json={
-                    "model": "openai/gpt-oss-20b:free",
+                    "model": "mistral-7b-instruct",
                     "messages": full_messages,
                     "temperature": 0.7,
                 },
